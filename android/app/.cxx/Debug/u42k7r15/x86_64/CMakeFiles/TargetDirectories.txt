@@ -1,0 +1,2 @@
+C:/Users/Hp/AndroidStudioProjects/network_alert_system/android/app/.cxx/Debug/u42k7r15/x86_64/CMakeFiles/edit_cache.dir
+C:/Users/Hp/AndroidStudioProjects/network_alert_system/android/app/.cxx/Debug/u42k7r15/x86_64/CMakeFiles/rebuild_cache.dir

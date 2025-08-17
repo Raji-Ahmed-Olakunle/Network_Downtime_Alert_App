@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "500987800419",
+    "project_id": "flutter-app-dev-00",
+    "storage_bucket": "flutter-app-dev-00.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:500987800419:android:d4f965c277036c9dea8156",
+        "android_client_info": {
+          "package_name": "com.example.network_alert_system"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "500987800419-74fp326qoe85bn4j6j09oafvfrfl9kp6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD9FndUQwKBhAmUtFmS0UZ3srzjIscAW0A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "500987800419-74fp326qoe85bn4j6j09oafvfrfl9kp6.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
